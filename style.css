@@ -1,0 +1,100 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #2e15153f;
+}
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    background-color: #000000;
+    position: relative;
+}
+nav img {
+    width: 400px;
+    height: 180px;
+}
+nav b {
+    color: white;
+    font-size: 22px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 30px;
+}
+nav a:hover {
+    color: orange;
+}
+nav a:first-of-type {
+    margin-left: auto;
+}
+#hledani {
+    padding: 12px;
+    width: 600px;
+    height: 65px;
+    border-radius: 5px;
+    border: none;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+main {
+    padding: 20px;
+    font-size: 20px;
+}
+.hlavni-produkt {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+}
+.hlavni-produkt img {
+    width: 600px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+.souvisejici {
+    display: flex;
+    gap: 20px;
+}
+.souvisejici section {
+    flex: 1;
+    background-color: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+    text-align: center;
+}
+.souvisejici img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+}
+button {
+    background-color: orange;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: darkorange;
+}
+input, select {
+    padding: 8px;
+}
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+hr {
+    border: 1px solid #ccc;
+}

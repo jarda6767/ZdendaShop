@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>ZdendaShop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div>
+                <img src="Logo.jpg" alt="Logo">
+            </div>
+            <input type="text" id="hledani" placeholder="Hledat produkt...">
+
+            <a href="#">Domů</a>
+            <a href="#">Produkty</a>
+            <a href="#">Kontakt</a>
+            <a href="#">Košík</a>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <h2>Detail produktu</h2>
+        <section class="hlavni-produkt">
+            <img src="mys.png" alt="Herní myš Pro X" width="600">
+            <h2>Herní myš Pro X</h2>
+            <h3>Cena: 1 299 Kč</h3>
+            <p>
+                Kvalitní herní myš s RGB podsvícením,
+                přesným senzorem a pohodlným designem.
+            </p>
+            <h3>Parametry:</h3>
+            <ul>
+                <li>bez podsvícení</li>
+                <li>16000 DPI</li>
+                <li>3 tlačítka</li>
+                <li>USB připojení</li>
+            </ul>
+            <form>
+                <label for="barva">Vyber barvu:</label>
+                <select id="barva" name="barva">
+                    <option>Černá</option>
+                    <option>Bílá</option>
+                    <option>Červená</option>
+                </select>
+                <br><br>
+                <label for="pocet">Počet kusů:</label>
+                <input
+                    type="number"
+                    id="pocet"
+                    name="pocet"
+                    min="1"
+                    value="1"
+                >
+                <br><br>
+                <button type="button">
+                    Přidat do košíku
+                </button>
+            </form>
+        </section>
+        <hr>
+        <h2>Podrobnosti o produktu</h2>
+        <p>
+            Myš je vhodná pro každodenní používání,
+            práci i hraní počítačových her.
+        </p>
+        <hr>
+        <h2>Související produkty</h2>
+        <div class="souvisejici">
+            <section>
+                <img src="klavesnice.webp" alt="Klávesnice">
+                <h3>Herní klávesnice</h3>
+                <p>1 599 Kč</p>
+                <button>Koupit</button>
+            </section>
+            <section>
+                <img src="sluchatka.webp" alt="Sluchátka">
+                <h3>Herní sluchátka</h3>
+                <p>999 Kč</p>
+                <button>Koupit</button>
+            </section>
+            <section>
+                <img src="podlozka.avif" alt="Podložka">
+                <h3>Herní podložka</h3>
+                <p>399 Kč</p>
+                <button>Koupit</button>
+            </section>
+        </div>
+    </main>
+    <hr>
+    <footer>
+        <p>ZdendaShop</p>
+        <p>Autor: Jaroslav Machatý</p>
+        <p>Kontakt: ZdendaShop@email.cz</p>
+    </footer>
+</body>
+</html>
