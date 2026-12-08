@@ -8,43 +8,48 @@ nav {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 15px;
-    background-color: #000000;
+    padding: 15px 25px;
+    background-color: black;
     position: relative;
 }
-nav img {
-    width: 400px;
-    height: 180px;
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
 }
-nav b {
+.logo img {
+    width: 200px;
+    height: 100px;
+    object-fit: contain;
+}
+.logo b {
     color: white;
-    font-size: 22px;
-}
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 10px;
-    font-size: 30px;
-}
-nav a:hover {
-    color: orange;
-}
-nav a:first-of-type {
-    margin-left: auto;
+    font-size: 26px;
 }
 #hledani {
     padding: 12px;
-    width: 600px;
-    height: 65px;
+    width: 350px;
     border-radius: 5px;
     border: none;
     position: absolute;
     left: 50%;
     transform: translateX(-50%);
 }
+.odkazy {
+    display: flex;
+    gap: 15px;
+    margin-left: auto;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+nav a:hover {
+    color: orange;
+}
 main {
     padding: 20px;
-    font-size: 20px;
 }
 .hlavni-produkt {
     background-color: white;
@@ -72,6 +77,7 @@ main {
 }
 .souvisejici img {
     width: 200px;
+    max-width: 100%;
     height: 200px;
     object-fit: contain;
 }
@@ -88,6 +94,8 @@ button:hover {
 }
 input, select {
     padding: 8px;
+    max-width: 100%;
+    box-sizing: border-box;
 }
 footer {
     background-color: #222;
@@ -95,6 +103,70 @@ footer {
     text-align: center;
     padding: 20px;
 }
+
 hr {
     border: 1px solid #ccc;
+}
+
+@media (max-width: 480px) {
+
+    nav {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .logo {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .logo img {
+        width: 160px;
+        height: 90px;
+    }
+
+    .logo b {
+        font-size: 22px;
+    }
+
+    #hledani {
+        width: 100%;
+        max-width: none;
+    }
+
+    .odkazy {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    .hlavni-produkt {
+        padding: 12px;
+    }
+
+    .hlavni-produkt img {
+        width: 100%;
+    }
+
+    .souvisejici {
+        flex-direction: column;
+    }
+
+    .souvisejici section {
+        flex: auto;
+        margin: 5px 0;
+    }
+
+    .souvisejici img {
+        width: 180px;
+        height: 180px;
+    }
+
+    footer {
+        padding: 15px;
+    }
 }
